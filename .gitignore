@@ -1,0 +1,5 @@
+venv/
+__pychache__/
+*.pyc
+.env
+nasa_publications.json
